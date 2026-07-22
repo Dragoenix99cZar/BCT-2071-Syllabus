@@ -7,12 +7,12 @@ Examination Marking Scheme: Theory(Duration, Assessment, Final) and Practical(Du
 | S.N. | Course Code | Course Title                 |   L    |   T   |    P    |  Total   | Duration | Assessment Marks | Final marks | Duration  | Assessment Marks | Final marks | Marks |
 | ---- | ----------- | ---------------------------- | :----: | :---: | :-----: | :------: | :------: | :--------------: | :---------: | :-------: | :--------------: | :---------: | :---: |
 |      |             |                              |        |       |         |          |  Theory  |      Theory      |   Theory    | Practical |    Practical     |  Practical  | Total |
-| 1    | SH 401      | Engineering Mathematics I    |   3    |   2   |    -    |    5     |    3     |        20        |     80      |     -     |        -         |      -      |  100  |
-| 2    | CT 401      | Computer Programming         |   3    |   -   |    3    |    6     |    3     |        20        |     80      |     -     |        50        |      -      |  150  |
-| 3    | ME 401      | Engineering Drawing I        |   1    |   -   |    3    |    4     |    -     |        -         |      -      |     3     |        60        |     40      |  100  |
-| 4    | SH 402      | Engineering Physics          |   4    |   1   |    2    |    7     |    3     |        20        |     80      |     3     |        20        |     30      |  150  |
-| 5    | CE 401      | Applied Mechanics            |   3    |   2   |    -    |    5     |    3     |        20        |     80      |     -     |        -         |      -      |  100  |
-| 6    | EE 401      | Basic Electrical Engineering |   3    |   1   |   1.5   |   5.5    |    3     |        20        |     80      |     3     |        25        |      -      |  125  |
+| 1    | [SH 401](./First-Year/11_Engineering_Mathematics_I.md)      | Engineering Mathematics I    |   3    |   2   |    -    |    5     |    3     |        20        |     80      |     -     |        -         |      -      |  100  |
+| 2    | [CT 401](./First-Year/11_Computer_Programming.md)      | Computer Programming         |   3    |   -   |    3    |    6     |    3     |        20        |     80      |     -     |        50        |      -      |  150  |
+| 3    | [ME 401](./First-Year/11_Engineering_Drawing_I.md)      | Engineering Drawing I        |   1    |   -   |    3    |    4     |    -     |        -         |      -      |     3     |        60        |     40      |  100  |
+| 4    | [SH 402](./First-Year/11_Engineering_Physics.md)      | Engineering Physics          |   4    |   1   |    2    |    7     |    3     |        20        |     80      |     3     |        20        |     30      |  150  |
+| 5    | [CE 401](./First-Year/11_Applied_Mechanics.md)      | Applied Mechanics            |   3    |   2   |    -    |    5     |    3     |        20        |     80      |     -     |        -         |      -      |  100  |
+| 6    | [EE 401](./First-Year/11_Basic_Electrical_Engineering.md)      | Basic Electrical Engineering |   3    |   1   |   1.5   |   5.5    |    3     |        20        |     80      |     3     |        25        |      -      |  125  |
 |      |             | **Total**                    | **17** | **6** | **9.5** | **32.5** |          |                  |             |           |                  |             |       |
 
 ## Year: 1st Part: 2nd (Semester: 2)
@@ -20,12 +20,12 @@ Examination Marking Scheme: Theory(Duration, Assessment, Final) and Practical(Du
 | S.N. | Course Code | Course Title                  |   L    |   T   |   P    | Total  | Duration | Assessment Marks | Final marks | Duration  | Assessment Marks | Final marks | Marks |
 | ---- | ----------- | ----------------------------- | :----: | :---: | :----: | :----: | :------: | :--------------: | :---------: | :-------: | :--------------: | :---------: | :---: |
 |      |             |                               |        |       |        |        |  Theory  |      Theory      |   Theory    | Practical |    Practical     |  Practical  | Total |
-| 1    | SH 451      | Engineering Mathematics II    |   3    |   2   |   -    |   5    |    3     |        20        |     80      |     -     |        -         |      -      |  100  |
-| 2    | ME 451      | Engineering Drawing II        |   1    |   -   |   3    |   4    |    -     |        -         |      -      |     3     |        60        |     40      |  100  |
-| 3    | EX 451      | Basic Electronics Engineering |   3    |   1   |  1.5   |  5.5   |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
-| 4    | SH 453      | Engineering Chemistry         |   3    |   1   |   3    |   7    |    3     |        20        |     80      |     3     |        20        |     30      |  150  |
-| 5    | ME 453      | Workshop Technology           |   1    |   -   |   3    |   4    |    -     |        10        |      -      |     -     |        40        |      -      |  50   |
-| 6    | ME 451      | Fundamental of Thermodynamics |   3    |   1   |  1.5   |  5.5   |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
+| 1    | [SH 451](./First-Year/12_Engineering_Mathematics_II.md)      | Engineering Mathematics II    |   3    |   2   |   -    |   5    |    3     |        20        |     80      |     -     |        -         |      -      |  100  |
+| 2    | [ME 451](./First-Year/12_Engineering_Drawing_II.md)      | Engineering Drawing II        |   1    |   -   |   3    |   4    |    -     |        -         |      -      |     3     |        60        |     40      |  100  |
+| 3    | [EX 451](./First-Year/12_Basic_Electronics_Engineering.md)      | Basic Electronics Engineering |   3    |   1   |  1.5   |  5.5   |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
+| 4    | [SH 453](./First-Year/12_Engineering_Chemistry.md)      | Engineering Chemistry         |   3    |   1   |   3    |   7    |    3     |        20        |     80      |     3     |        20        |     30      |  150  |
+| 5    | [ME 453](./First-Year/12_Workshop_Technology.md)      | Workshop Technology           |   1    |   -   |   3    |   4    |    -     |        10        |      -      |     -     |        40        |      -      |  50   |
+| 6    | [ME 451](./First-Year/12_Fundamental_of_Thermodynamics.md)      | Fundamental of Thermodynamics |   3    |   1   |  1.5   |  5.5   |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
 |      |             | **Total**                     | **14** | **5** | **12** | **31** |          |                  |             |           |                  |             |       |
 
 ## Year: 2nd Part: 1st (Semester: 3)
