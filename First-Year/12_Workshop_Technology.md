@@ -3,6 +3,7 @@
 |  Code  | Year | Part | Lecture | Tutorial | Practical | Total Credit |
 | :----: | :--: | :--: | :-----: | :------: | :-------: | :----------: |
 | ME 453 |  1   |  2   |    1    |    -     |     3     |      4       |
+
 **Examination Scheme**
 
 |  Theory  |      Theory      |   Theory    | Practical |    Practical     |  Practical  | Total |

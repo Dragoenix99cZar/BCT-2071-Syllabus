@@ -58,6 +58,7 @@ To familiarize the students with their roles in the society, ethical and legal e
 | 6.5   | Conflict and Dispute Management                                               |       |
 |       |                                                                               |       |
 | **7** | **Case Studies based on Engineering Practices**                               | **4** |
+
 *Note: This should more focus on the relevant department basis.*
 
 **References:**

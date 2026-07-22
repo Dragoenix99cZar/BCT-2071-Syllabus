@@ -33,13 +33,13 @@ Examination Marking Scheme: Theory(Duration, Assessment, Final) and Practical(Du
 | S.N. | Course Code | Course Title                    |   L    |   T   |    P     |  Total   | Duration | Assessment Marks | Final marks | Duration  | Assessment Marks | Final marks | Marks |
 | ---- | ----------- | ------------------------------- | :----: | :---: | :------: | :------: | :------: | :--------------: | :---------: | :-------: | :--------------: | :---------: | :---: |
 |      |             |                                 |        |       |          |          |  Theory  |      Theory      |   Theory    | Practical |    Practical     |  Practical  | Total |
-| 1    | SH 501      | Engineering Mathematics III     |   3    |   2   |    -     |    5     |    3     |        20        |     80      |     -     |        -         |      -      |  100  |
-| 2    | CT 501      | Object Oriented Programming     |   3    |   -   |    3     |    6     |    3     |        20        |     80      |     -     |        50        |      -      |  150  |
-| 3    | EE 501      | Electric Circuit Theory         |   3    |   1   |   1.5    |   5.5    |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
-| 4    | CT 502      | Theory of Computation           |   3    |   1   |    -     |    4     |    3     |        20        |     80      |     -     |        -         |      -      |  100  |
-| 5    | EX 501      | Electronic Devices and Circuits |   3    |   1   |   1.5    |   5.5    |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
-| 6    | EX 502      | Digital Logic                   |   3    |   -   |    3     |    6     |    3     |        20        |     80      |     -     |        50        |      -      |  150  |
-| 7    | EX 503      | Electromagnetics                |   3    |   1   |   1.5    |   5.5    |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
+| 1    | [SH 501](./Second-Year/21_Engineering_Mathematics_III.md)      | Engineering Mathematics III     |   3    |   2   |    -     |    5     |    3     |        20        |     80      |     -     |        -         |      -      |  100  |
+| 2    | [CT 501](./Second-Year/21_Object_Oriented_Programming.md)      | Object Oriented Programming     |   3    |   -   |    3     |    6     |    3     |        20        |     80      |     -     |        50        |      -      |  150  |
+| 3    | [EE 501](./Second-Year/21_Electric_Circuit_Theory.md)      | Electric Circuit Theory         |   3    |   1   |   1.5    |   5.5    |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
+| 4    | [CT 502](./Second-Year/21_Theory_of_Computation.md)      | Theory of Computation           |   3    |   1   |    -     |    4     |    3     |        20        |     80      |     -     |        -         |      -      |  100  |
+| 5    | [EX 501](./Second-Year/21_Electronic_Devices_and_Circuits.md)      | Electronic Devices and Circuits |   3    |   1   |   1.5    |   5.5    |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
+| 6    | [EX 502](./Second-Year/21_Digital_Logic.md)      | Digital Logic                   |   3    |   -   |    3     |    6     |    3     |        20        |     80      |     -     |        50        |      -      |  150  |
+| 7    | [EX 503](./Second-Year/21_Electromagnetics.md)      | Electromagnetics                |   3    |   1   |   1.5    |   5.5    |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
 |      |             | **Total**                       | **21** | **6** | **10.5** | **37.5** |          |                  |             |           |                  |             |       |
 
 ## Year: 2nd Part: 2nd (Semester: 4)
@@ -47,41 +47,41 @@ Examination Marking Scheme: Theory(Duration, Assessment, Final) and Practical(Du
 | S.N. | Course Code | Course Title                 |   L    |   T   |   P    | Total  | Duration | Assessment Marks | Final marks | Duration  | Assessment Marks | Final marks | Marks |
 | ---- | ----------- | ---------------------------- | :----: | :---: | :----: | :----: | :------: | :--------------: | :---------: | :-------: | :--------------: | :---------: | :---: |
 |      |             |                              |        |       |        |        |  Theory  |      Theory      |   Theory    | Practical |    Practical     |  Practical  | Total |
-| 1    | EE 554      | Electrical Machine           |   3    |   1   |  1.5   |  5.5   |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
-| 2    | SH 553      | Numerical Method             |   3    |   1   |   3    |   7    |    3     |        20        |     80      |     -     |        50        |      -      |  150  |
-| 3    | SH 551      | Applied Mathematics          |   3    |   1   |   -    |   4    |    3     |        20        |     80      |     -     |        -         |      -      |  100  |
-| 4    | EE 552      | Instrumentation I            |   3    |   1   |  1.5   |  5.5   |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
-| 5    | CT 552      | Data Structure and Algorithm |   3    |   -   |   3    |   6    |    3     |        20        |     80      |     -     |        50        |      -      |  150  |
-| 6    | EX 551      | Microprocessor               |   3    |   1   |   3    |   7    |    3     |        20        |     80      |     -     |        50        |      -      |  150  |
-| 7    | CT 551      | Discrete Structure           |   3    |   -   |   -    |   3    |    3     |        20        |     80      |     -     |        -         |      -      |  100  |
+| 1    | [EE 554](./Second-Year/22_Electrical_Machine.md)      | Electrical Machine           |   3    |   1   |  1.5   |  5.5   |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
+| 2    | [SH 553](./Second-Year/22_Numerical_Methods.md)      | Numerical Method             |   3    |   1   |   3    |   7    |    3     |        20        |     80      |     -     |        50        |      -      |  150  |
+| 3    | [SH 551](./Second-Year/22_Applied_Mathematics.md)      | Applied Mathematics          |   3    |   1   |   -    |   4    |    3     |        20        |     80      |     -     |        -         |      -      |  100  |
+| 4    | [EE 552](./Second-Year/22_Instrumentation_I.md)      | Instrumentation I            |   3    |   1   |  1.5   |  5.5   |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
+| 5    | [CT 552](./Second-Year/22_Data_Structure_and_Algorithm.md)      | Data Structure and Algorithm |   3    |   -   |   3    |   6    |    3     |        20        |     80      |     -     |        50        |      -      |  150  |
+| 6    | [EX 551](./Second-Year/22_Microprocessor.md)      | Microprocessor               |   3    |   1   |   3    |   7    |    3     |        20        |     80      |     -     |        50        |      -      |  150  |
+| 7    | [CT 551](./Second-Year/22_Discrete_Structure.md)      | Discrete Structure           |   3    |   -   |   -    |   3    |    3     |        20        |     80      |     -     |        -         |      -      |  100  |
 |      |             | **Total**                    | **21** | **5** | **12** | **38** |          |                  |             |           |                  |             |       |
 
 ## Year: 3rd Part: 1st (Semester: 5)
 
-| S.N. | Course Code | Course Title                           |   L    |   T   |   P    | Total  | Duration | Assessment Marks | Final marks | Duration  | Assessment Marks | Final marks | Marks |
-| ---- | ----------- | -------------------------------------- | :----: | :---: | :----: | :----: | :------: | :--------------: | :---------: | :-------: | :--------------: | :---------: | :---: |
-|      |             |                                        |        |       |        |        |  Theory  |      Theory      |   Theory    | Practical |    Practical     |  Practical  | Total |
-| 1    | SH 601      | Communication English                  |   3    |   1   |   2    |   6    |    3     |        20        |     80      |     -     |        -         |     25      |  125  |
-| 2    | SH 602      | Probability and Statistics             |   3    |   1   |   -    |   4    |    3     |        20        |     80      |     -     |        -         |      -      |  100  |
-| 3    | CT 601      | Software Engineering                   |   3    |   1   |  1.5   |  5.5   |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
-| 4    | EX 602      | Instrumentation II                     |   3    |   1   |  1.5   |  5.5   |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
-| 5    | CT 603      | Computer Organization and Architecture |   3    |   1   |  1.5   |  5.5   |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
-| 6    | EX 603      | Computer Graphics                      |   3    |   1   |   3    |   7    |    3     |        20        |     80      |     -     |        50        |      -      |  150  |
-| 7    | CT 602      | Data Communication                     |   3    |   1   |  1.5   |  5.5   |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
-|      |             | **Total**                              | **21** | **7** | **11** | **39** |          |                  |             |           |                  |             |       |
+| S.N. | Course Code | Course Title                                               |   L                                    |   T    |   P    | Total  | Duration | Assessment Marks | Final marks | Duration  | Assessment Marks | Final marks | Marks |
+| ---- | ----------- | ---------------------------------------------------------- | :------------------------------------: | :----: | :----: | :----: | :------: | :--------------: | :---------: | :-------: | :--------------: | :---------: | :---: |
+|      |             |                                                            |                                        |        |        |        |  Theory  |      Theory      |   Theory    | Practical |    Practical     |  Practical  | Total |
+| 1    | [SH 601](./Third-Year/31_Communication_English.md)                       | Communication English                  |   3    |   1   |   2    |   6    |    3     |        20        |     80      |     -     |        -         |     25      |  125  |
+| 2    | [SH 602](./Third-Year/31_Probability_and_Statistics.md)                  | Probability and Statistics             |   3    |   1   |   -    |   4    |    3     |        20        |     80      |     -     |        -         |      -      |  100  |
+| 3    | [CT 601](./Third-Year/31_Software_Engineering.md)                        | Software Engineering                   |   3    |   1   |  1.5   |  5.5   |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
+| 4    | [EX 602](./Third-Year/31_Instrumentation_II.md)                          | Instrumentation II                     |   3    |   1   |  1.5   |  5.5   |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
+| 5    | [CT 603](./Third-Year/31_Computer_Organization_and_Architecture.md)      | Computer Organization and Architecture |   3    |   1   |  1.5   |  5.5   |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
+| 6    | [EX 603](./Third-Year/31_Computer_Graphics.md)                           | Computer Graphics                      |   3    |   1   |   3    |   7    |    3     |        20        |     80      |     -     |        50        |      -      |  150  |
+| 7    | [CT 602](./Third-Year/31_Data_Communication.md)                          | Data Communication                     |   3    |   1   |  1.5   |  5.5   |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
+|      |             | **Total**                                                  | **21** | **7** | **11** | **39** |          |                  |             |           |                  |             |       |
 
 ## Year: 3rd Part: 2nd (Semester: 6)
 
 | S.N. | Course Code | Course Title                        |   L    |   T   |   P    | Total  | Duration | Assessment Marks | Final marks | Duration  | Assessment Marks | Final marks | Marks |
 | ---- | ----------- | ----------------------------------- | :----: | :---: | :----: | :----: | :------: | :--------------: | :---------: | :-------: | :--------------: | :---------: | :---: |
 |      |             |                                     |        |       |        |        |  Theory  |      Theory      |   Theory    | Practical |    Practical     |  Practical  | Total |
-| 1    | CE 655      | Engineering Economics               |   3    |   1   |   -    |   4    |    3     |        20        |     80      |     -     |        -         |      -      |  100  |
-| 2    | CT 655      | Embedded System                     |   3    |   1   |  1.5   |  5.5   |    3     |        20        |     80      |     -     |        50        |      -      |  150  |
-| 3    | CT 653      | Artificial Intelligence             |   3    |   1   |  1.5   |  5.5   |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
-| 4    | CT 652      | Database Management System          |   3    |   1   |   3    |   7    |    3     |        20        |     80      |     -     |        50        |      -      |  150  |
-| 5    | CT 651      | Object Oriented Analysis and Design |   3    |   -   |  1.5   |  4.5   |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
-| 6    | CT 656      | Operating System                    |   3    |   1   |  1.5   |  5.5   |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
-| 7    | CT 654      | Minor Project                       |   -    |   -   |   4    |   4    |    -     |        -         |      -      |     -     |        50        |     25      |  75   |
+| 1    | [CE 655](./Third-Year/32_Engineering_Economics.md)      | Engineering Economics               |   3    |   1   |   -    |   4    |    3     |        20        |     80      |     -     |        -         |      -      |  100  |
+| 2    | [CT 655](./Third-Year/32_Embedded_System.md)      | Embedded System                     |   3    |   1   |  1.5   |  5.5   |    3     |        20        |     80      |     -     |        50        |      -      |  150  |
+| 3    | [CT 653](./Third-Year/32_Artificial_Intelligence.md)      | Artificial Intelligence             |   3    |   1   |  1.5   |  5.5   |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
+| 4    | [CT 652](./Third-Year/32_Database_Management_System.md)      | Database Management System          |   3    |   1   |   3    |   7    |    3     |        20        |     80      |     -     |        50        |      -      |  150  |
+| 5    | [CT 651](./Third-Year/32_Object_Oriented_Analysis_and_Design.md)      | Object Oriented Analysis and Design |   3    |   -   |  1.5   |  4.5   |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
+| 6    | [CT 656](./Third-Year/32_Operating_System.md)      | Operating System                    |   3    |   1   |  1.5   |  5.5   |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
+| 7    | [CT 654](./Third-Year/32_Minor_Project.md)      | Minor Project                       |   -    |   -   |   4    |   4    |    -     |        -         |      -      |     -     |        50        |     25      |  75   |
 |      |             | **Total**                           | **18** | **5** | **13** | **36** |          |                  |             |           |                  |             |       |
 
 ## Year: 4th Part: 1st (Semester: 7)
@@ -89,28 +89,28 @@ Examination Marking Scheme: Theory(Duration, Assessment, Final) and Practical(Du
 | S.N. | Course Code | Course Title                           |   L    |   T   |    P     |  Total   | Duration | Assessment Marks | Final marks | Duration  | Assessment Marks | Final marks | Marks |
 | ---- | ----------- | -------------------------------------- | :----: | :---: | :------: | :------: | :------: | :--------------: | :---------: | :-------: | :--------------: | :---------: | :---: |
 |      |             |                                        |        |       |          |          |  Theory  |      Theory      |   Theory    | Practical |    Practical     |  Practical  | Total |
-| 1    | CT 701      | Project Management                     |   3    |   1   |    -     |    4     |    3     |        20        |     80      |     -     |        -         |      -      |  100  |
-| 2    | ME 708      | Organization and Management            |   3    |   1   |    -     |    4     |    3     |        20        |     80      |     -     |        -         |      -      |  100  |
-| 3    | EX 701      | Energy Environment and Society         |   2    |   -   |    -     |    2     |   1.5    |        10        |     40      |     -     |        -         |      -      |  50   |
-| 4    | CT 702      | Computer Network                       |   3    |   1   |    3     |    7     |    3     |        20        |     80      |     -     |        50        |      -      |  150  |
-| 5    | CT 703      | Distributed System                     |   3    |   1   |   1.5    |   5.5    |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
-| 6    | CT 704      | Digital Signal Analysis and Processing |   3    |   1   |   1.5    |   5.5    |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
-| 7    | CT 725-02   | Elective I (Data Mining)               |   3    |   1   |   1.5    |   5.5    |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
-| 8    | CT 707      | Project (Part A)                       |   -    |   -   |    3     |    3     |    -     |        -         |      -      |     -     |        50        |      -      |  50   |
+| 1    | [CT 701](./Fourth-Year/41_Project_Management.md)   | Project Management                     |   3    |   1   |    -     |    4     |    3     |        20        |     80      |     -     |        -         |      -      |  100  |
+| 2    | [ME 708](./Fourth-Year/41_Organization_and_Management.md)   | Organization and Management            |   3    |   1   |    -     |    4     |    3     |        20        |     80      |     -     |        -         |      -      |  100  |
+| 3    | [EX 701](./Fourth-Year/41_Energy_Environment_and_Society.md)   | Energy Environment and Society         |   2    |   -   |    -     |    2     |   1.5    |        10        |     40      |     -     |        -         |      -      |  50   |
+| 4    | [CT 702](./Fourth-Year/41_Computer_Network.md)   | Computer Network                       |   3    |   1   |    3     |    7     |    3     |        20        |     80      |     -     |        50        |      -      |  150  |
+| 5    | [CT 703](./Fourth-Year/41_Distributed_System.md)   | Distributed System                     |   3    |   1   |   1.5    |   5.5    |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
+| 6    | [CT 704](./Fourth-Year/41_Digital_Signal_Analysis_and_Processing.md)   | Digital Signal Analysis and Processing |   3    |   1   |   1.5    |   5.5    |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
+| 7    | [CT 725-02](./Fourth-Year/41_Elective_I(Data_Mining).md)   | Elective I (Data Mining)               |   3    |   1   |   1.5    |   5.5    |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
+| 8    | [CT 707](./Fourth-Year/41_Project_I_(Part_A).md)   | Project (Part A)                       |   -    |   -   |    3     |    3     |    -     |        -         |      -      |     -     |        50        |      -      |  50   |
 |      |             | **Total**                              | **20** | **6** | **10.5** | **36.5** |          |                  |             |           |                  |             |       |
 
 ## Year: 4th Part: 2nd (Semester: 8)
 
-| S.N. | Course Code | Course Title                        |   L    |   T   |   P    | Total  | Duration | Assessment Marks | Final marks | Duration  | Assessment Marks | Final marks | Marks |
-| ---- | ----------- | ----------------------------------- | :----: | :---: | :----: | :----: | :------: | :--------------: | :---------: | :-------: | :--------------: | :---------: | :---: |
-|      |             |                                     |        |       |        |        |  Theory  |      Theory      |   Theory    | Practical |    Practical     |  Practical  | Total |
-| 1    | CE 752      | Engineering Professional Practice   |   2    |   -   |   -    |   2    |   1.5    |        10        |     40      |     -     |        -         |      -      |  50   |
-| 2    | CT 751      | Information Systems                 |   3    |   1   |   -    |   4    |    3     |        20        |     80      |     -     |        -         |      -      |  100  |
-| 3    | CT 753      | Simulation and Modeling             |   3    |   1   |  1.5   |  5.5   |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
-| 4    | CT 754      | Internet and Intranet               |   3    |   1   |  1.5   |  5.5   |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
-| 5    | CT 765-07   | Elective II (Big Data Technologies) |   3    |   1   |  1.5   |  5.5   |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
-| 6    | CT 785-03   | Elective III (Multimedia System)    |   3    |   1   |  1.5   |  5.5   |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
-| 7    | CT 755      | Project II (Part B)                 |   -    |   -   |   6    |   6    |    -     |        -         |      -      |     -     |        50        |     50      |  100  |
+| S.N. | Course Code   | Course Title                        |   L    |   T   |   P    | Total  | Duration | Assessment Marks | Final marks | Duration  | Assessment Marks | Final marks | Marks |
+| ---- | ------------- | ----------------------------------- | :----: | :---: | :----: | :----: | :------: | :--------------: | :---------: | :-------: | :--------------: | :---------: | :---: |
+|      |               |                                     |        |       |        |        |  Theory  |      Theory      |   Theory    | Practical |    Practical     |  Practical  | Total |
+| 1    | [CE 752](./Fourth-Year/42_Engineering_Professional_Practice.md)      | Engineering Professional Practice   |   2    |   -   |   -    |   2    |   1.5    |        10        |     40      |     -     |        -         |      -      |  50   |
+| 2    | [CT 751](./Fourth-Year/42_Information_Systems.md)      | Information Systems                 |   3    |   1   |   -    |   4    |    3     |        20        |     80      |     -     |        -         |      -      |  100  |
+| 3    | [CT 753](./Fourth-Year/42_Simulation_and_Modeling.md)      | Simulation and Modeling             |   3    |   1   |  1.5   |  5.5   |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
+| 4    | [CT 754](./Fourth-Year/42_Internet_and_Intranet.md)      | Internet and Intranet               |   3    |   1   |  1.5   |  5.5   |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
+| 5    | [CT 765-07](./Fourth-Year/42_Elective_II(Big_Data_Technologies).md)   | Elective II (Big Data Technologies) |   3    |   1   |  1.5   |  5.5   |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
+| 6    | [CT 785-03](./Fourth-Year/42_Elective_III(Multimedia_System).md)   | Elective III (Multimedia System)    |   3    |   1   |  1.5   |  5.5   |    3     |        20        |     80      |     -     |        25        |      -      |  125  |
+| 7    | [CT 755](./Fourth-Year/42_Project_II_(Part_B).md)      | Project II (Part B)                 |   -    |   -   |   6    |   6    |    -     |        -         |      -      |     -     |        50        |     50      |  100  |
 |      |             | **Total**                           | **17** | **5** | **12** | **34** |          |                  |             |           |                  |             |       |
 
 #### Total Credits: 284.5
