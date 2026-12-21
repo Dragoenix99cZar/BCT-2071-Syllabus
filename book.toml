@@ -1,0 +1,7 @@
+[book]
+title = "BCT-2071-Syllabus"
+authors = ["Aman Karn"]
+language = "en"
+
+[output.html]
+additional-css = ["custom.css"]

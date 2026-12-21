@@ -1,0 +1,78 @@
+# Summary
+
+[BCT 2071 Syllabus](README.md)
+
+# First Year
+
+- [Semester 1 (Year 1, Part 1)]()
+  - [CE 401: Applied Mechanics](./First-Year/11_Applied_Mechanics.md)
+  - [EE 401: Basic Electrical Engineering](./First-Year/11_Basic_Electrical_Engineering.md)
+  - [CT 401: Computer Programming](./First-Year/11_Computer_Programming.md)
+  - [ME 401: Engineering Drawing I](./First-Year/11_Engineering_Drawing_I.md)
+  - [SH 401: Engineering Mathematics I](./First-Year/11_Engineering_Mathematics_I.md)
+  - [SH 402: Engineering Physics](./First-Year/11_Engineering_Physics.md)
+- [Semester 2 (Year 1, Part 2)]()
+  - [SH 451: Engineering Mathematics II](./First-Year/12_Engineering_Mathematics_II.md)
+  - [ME 451: Engineering Drawing II](./First-Year/12_Engineering_Drawing_II.md)
+  - [EX 451: Basic Electronics Engineering](./First-Year/12_Basic_Electronics_Engineering.md)
+  - [SH 453: Engineering Chemistry](./First-Year/12_Engineering_Chemistry.md)
+  - [ME 453: Workshop Technology](./First-Year/12_Workshop_Technology.md)
+  - [ME 451: Fundamental of Thermodynamics](./First-Year/12_Fundamental_of_Thermodynamics.md)
+
+# Second Year
+
+- [Semester 3 (Year 2, Part 1)]()
+  - [SH 501: Engineering Mathematics III](./Second-Year/21_Engineering_Mathematics_III.md)
+  - [CT 501: Object Oriented Programming](./Second-Year/21_Object_Oriented_Programming.md)
+  - [EE 501: Electric Circuit Theory](./Second-Year/21_Electric_Circuit_Theory.md)
+  - [CT 502: Theory of Computation](./Second-Year/21_Theory_of_Computation.md)
+  - [EX 501: Electronic Devices and Circuits](./Second-Year/21_Electronic_Devices_and_Circuits.md)
+  - [EX 502: Digital Logic](./Second-Year/21_Digital_Logic.md)
+  - [EX 503: Electromagnetics](./Second-Year/21_Electromagnetics.md)
+- [Semester 4 (Year 2, Part 2)]()
+  - [EE 554: Electrical Machine](./Second-Year/22_Electrical_Machine.md)
+  - [SH 553: Numerical Method](./Second-Year/22_Numerical_Methods.md)
+  - [SH 551: Applied Mathematics](./Second-Year/22_Applied_Mathematics.md)
+  - [EE 552: Instrumentation I](./Second-Year/22_Instrumentation_I.md)
+  - [CT 552: Data Structure and Algorithm](./Second-Year/22_Data_Structure_and_Algorithm.md)
+  - [EX 551: Microprocessor](./Second-Year/22_Microprocessor.md)
+  - [CT 551: Discrete Structure](./Second-Year/22_Discrete_Structure.md)
+
+# Third Year
+
+- [Semester 5 (Year 3, Part 1)]()
+  - [SH 601: Communication English](./Third-Year/31_Communication_English.md)
+  - [SH 602: Probability and Statistics](./Third-Year/31_Probability_and_Statistics.md)
+  - [CT 601: Software Engineering](./Third-Year/31_Software_Engineering.md)
+  - [EX 602: Instrumentation II](./Third-Year/31_Instrumentation_II.md)
+  - [CT 603: Computer Organization and Architecture](./Third-Year/31_Computer_Organization_and_Architecture.md)
+  - [EX 603: Computer Graphics](./Third-Year/31_Computer_Graphics.md)
+  - [CT 602: Data Communication](./Third-Year/31_Data_Communication.md)
+- [Semester 6 (Year 3, Part 2)]()
+  - [CE 655: Engineering Economics](./Third-Year/32_Engineering_Economics.md)
+  - [CT 655: Embedded System](./Third-Year/32_Embedded_System.md)
+  - [CT 653: Artificial Intelligence](./Third-Year/32_Artificial_Intelligence.md)
+  - [CT 652: Database Management System](./Third-Year/32_Database_Management_System.md)
+  - [CT 651: Object Oriented Analysis and Design](./Third-Year/32_Object_Oriented_Analysis_and_Design.md)
+  - [CT 656: Operating System](./Third-Year/32_Operating_System.md)
+  - [CT 654: Minor Project](./Third-Year/32_Minor_Project.md)
+
+# Fourth Year
+
+- [Semester 7 (Year 4, Part 1)]()
+  - [CT 701: Project Management](./Fourth-Year/41_Project_Management.md)
+  - [ME 708: Organization and Management](./Fourth-Year/41_Organization_and_Management.md)
+  - [EX 701: Energy Environment and Society](./Fourth-Year/41_Energy_Environment_and_Society.md)
+  - [CT 702: Computer Network](./Fourth-Year/41_Computer_Network.md)
+  - [CT 703: Distributed System](./Fourth-Year/41_Distributed_System.md)
+  - [CT 704: Digital Signal Analysis and Processing](./Fourth-Year/41_Digital_Signal_Analysis_and_Processing.md)
+  - [CT 725-02: Elective I (Data Mining)](./Fourth-Year/41_Elective_I(Data_Mining).md)
+  - [CT 707: Project (Part A)](./Fourth-Year/41_Project_I_(Part_A).md)
+- [Semester 8 (Year 4, Part 2)]()
+  - [CE 752: Engineering Professional Practice](./Fourth-Year/42_Engineering_Professional_Practice.md)
+  - [CT 751: Information Systems](./Fourth-Year/42_Information_Systems.md)
+  - [CT 753: Simulation and Modeling](./Fourth-Year/42_Simulation_and_Modeling.md)
+  - [CT 754: Internet and Intranet](./Fourth-Year/42_Internet_and_Intranet.md)
+  - [CT 765-07: Elective II (Big Data Technologies)](./Fourth-Year/42_Elective_II(Big_Data_Technologies).md)
+  - [CT 785-03: Elective III (Multimedia System)](./Fourth-Year/42_Elective_III(Multimedia_System).md)
+  - [CT 755: Project II (Part B)](./Fourth-Year/42_Project_II_(Part_B).md)
