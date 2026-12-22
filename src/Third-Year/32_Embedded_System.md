@@ -9,7 +9,7 @@
 |  Theory  |      Theory      |   Theory    | Practical |    Practical     |  Practical  | Total |
 | :------: | :--------------: | :---------: | :-------: | :--------------: | :---------: | :---: |
 | Duration | Assessment Marks | Final marks | Duration  | Assessment Marks | Final marks | Marks |
-|    3     |        20        |     80      |     -     |        50        |      -      |  150  |
+|    3     |        20        |     80      |     -     |        25        |      -      |  125  |
 
 **Course Objective:**
 To introduce students to understand and familiarization on applied computing principles in emerging technologies and applications for embedded systems

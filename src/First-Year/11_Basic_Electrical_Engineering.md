@@ -103,7 +103,8 @@ After completion of this course the student will understand the fundamental conc
 6. Measurement of Voltage, current& power in a three-phase circuit  
    * Two-wattmeter method of power measurement in R, RL and RC three phase circuits  
    * Watts ratio curve  
-   
+
+
 **References:**
 1. J.R Cogdell, "Foundations of Electrical Engineering", prentice Hall, Englewood Cliffs, New Jersey, 1990.  
 2. I.M Smith, "Hughes Electrical Technology", Addison-Wesley, IS Print,2000
