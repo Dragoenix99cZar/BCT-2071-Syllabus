@@ -1,6 +1,6 @@
 # Summary
 
-[BCT 2071 Syllabus](README.md)
+[BCT 2071 Syllabus](../README.md)
 
 # First Year
 
